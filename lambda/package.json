@@ -1,0 +1,19 @@
+{
+  "name": "alexa-claude",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Skill pessoal da Alexa (pt-BR) que conversa com o Claude e cria tarefas como issues do GitHub",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.4.0",
+    "ask-sdk-core": "^2.12.0",
+    "ask-sdk-model": "^1.39.0"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "pt-BR": {
+          "name": "Meu Claude",
+          "summary": "Conversa por voz com o Claude e cria tarefas como issues do GitHub.",
+          "description": "Skill pessoal. Responde só às contas da lista de permitidos. É só falar: o Cleiton responde perguntas e, quando o pedido é uma implementação, faz as perguntas que faltarem, lê um resumo e só cria a issue no GitHub depois do seu sim.",
+          "examplePhrases": [
+            "Alexa, abrir meu cleiton",
+            "Alexa, pede pro meu cleiton quanto vive um hipopótamo",
+            "Alexa, diz ao meu cleiton que o relatório não está fechando na hora certa"
+          ],
+          "keywords": []
+        }
+      },
+      "isAvailableWorldwide": false,
+      "distributionCountries": ["BR"],
+      "testingInstructions": "Skill pessoal; não é publicada na loja.",
+      "category": "PRODUCTIVITY"
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "arn:aws:lambda:us-east-1:<ACCOUNT_ID>:function:<FUNCTION_NAME>"
+        }
+      }
+    },
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": false,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "containsAds": false,
+      "locales": {
+        "pt-BR": {}
+      }
+    },
+    "manifestVersion": "1.0"
+  }
+}

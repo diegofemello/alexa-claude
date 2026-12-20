@@ -1,0 +1,55 @@
+name: Publicar Lambda
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: publicar-lambda
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    if: vars.AWS_ROLE_ARN != '' && vars.LAMBDA_FUNCTION != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write
+    defaults:
+      run:
+        working-directory: lambda
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: lambda/package-lock.json
+
+      - name: Instalar dependências
+        run: npm ci --no-audit --no-fund
+
+      - name: Specs
+        run: npm test
+
+      - name: Empacotar (só dependências de produção, sem test/)
+        run: |
+          npm ci --omit=dev --no-audit --no-fund
+          zip -qr ../lambda.zip . -x 'test/*' -x 'node_modules/.bin/*'
+          ls -lh ../lambda.zip
+
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: us-east-1
+
+      - name: Publicar na Lambda
+        env:
+          FUNCAO: ${{ vars.LAMBDA_FUNCTION }}
+        run: |
+          aws lambda update-function-code --function-name "$FUNCAO" --zip-file fileb://../lambda.zip --query '{versao: Version, atualizado: LastModified, estado: LastUpdateStatus}'
+          aws lambda wait function-updated --function-name "$FUNCAO"
+          echo "Lambda $FUNCAO atualizada."

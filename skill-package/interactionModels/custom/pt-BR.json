@@ -1,0 +1,156 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "meu cleiton",
+      "intents": [
+        {
+          "name": "FalaLivreIntent",
+          "slots": [
+            {
+              "name": "texto",
+              "type": "TEXTO_LIVRE"
+            }
+          ],
+          "samples": [
+            "{texto}"
+          ]
+        },
+        {
+          "name": "PerguntaIntent",
+          "slots": [
+            {
+              "name": "pergunta",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "pergunta {pergunta}",
+            "pergunta para ele {pergunta}",
+            "me diz {pergunta}",
+            "me diga {pergunta}",
+            "me fala {pergunta}",
+            "me fale {pergunta}",
+            "me explica {pergunta}",
+            "me explique {pergunta}",
+            "me explicar {pergunta}",
+            "quero saber {pergunta}",
+            "eu quero saber {pergunta}",
+            "responde {pergunta}",
+            "responda {pergunta}"
+          ]
+        },
+        {
+          "name": "TarefaIntent",
+          "slots": [
+            {
+              "name": "descricao",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "tarefa {descricao}",
+            "nova tarefa {descricao}",
+            "implementa {descricao}",
+            "implemente {descricao}",
+            "cria uma tarefa {descricao}",
+            "cria uma tarefa para {descricao}",
+            "crie uma tarefa {descricao}",
+            "crie uma tarefa para {descricao}"
+          ]
+        },
+        {
+          "name": "AMAZON.YesIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NoIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": [
+            "valeu",
+            "tchau",
+            "valeu cleiton",
+            "tchau cleiton"
+          ]
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "TEXTO_LIVRE",
+          "values": [
+            { "name": { "value": "quanto vive um hipopótamo" } },
+            { "name": { "value": "qual a capital da austrália" } },
+            { "name": { "value": "o que é uma api" } },
+            { "name": { "value": "como funciona a fotossíntese" } },
+            { "name": { "value": "quem ganhou a copa de dois mil e dois" } },
+            { "name": { "value": "por que o céu é azul" } },
+            { "name": { "value": "qual a distância da terra até a lua" } },
+            { "name": { "value": "me conta uma curiosidade sobre polvos" } },
+            { "name": { "value": "qual a diferença entre vírus e bactéria" } },
+            { "name": { "value": "o que significa latência numa api" } },
+            { "name": { "value": "como eu faço um bolo de cenoura" } },
+            { "name": { "value": "vale a pena aprender rust" } },
+            { "name": { "value": "quanto é dezessete vezes vinte e três" } },
+            { "name": { "value": "explica o que é um índice no mongo" } },
+            { "name": { "value": "quem foi santos dumont" } },
+            { "name": { "value": "o que é nestjs" } },
+            { "name": { "value": "que dia cai o carnaval do ano que vem" } },
+            { "name": { "value": "como se diz obrigado em japonês" } },
+            { "name": { "value": "o que você acha de angular sem zone" } },
+            { "name": { "value": "quando foi inventada a internet" } },
+            { "name": { "value": "conta uma piada" } },
+            { "name": { "value": "qual a melhor forma de organizar um projeto grande" } },
+            { "name": { "value": "corrige o bug do relatório" } },
+            { "name": { "value": "o relatório não está fechando na hora certa" } },
+            { "name": { "value": "adiciona um filtro por data na lista de pedidos" } },
+            { "name": { "value": "quero que o lembrete seja enviado também no fim de semana" } },
+            { "name": { "value": "a tela de exportação está demorando demais" } },
+            { "name": { "value": "cria um botão novo para sortear um item da lista" } },
+            { "name": { "value": "muda a mensagem de boas vindas do app" } },
+            { "name": { "value": "o total do carrinho aparece errado depois do desconto" } },
+            { "name": { "value": "faz o app avisar quando o prazo estiver acabando" } },
+            { "name": { "value": "libera a exportação sem limite diário para os administradores" } },
+            { "name": { "value": "o frete está calculando errado no carrinho" } },
+            { "name": { "value": "coloca um filtro por equipe no relatório" } },
+            { "name": { "value": "precisa arrumar o filtro que não aplica o valor" } },
+            { "name": { "value": "o app está enviando duas vezes o mesmo e-mail" } },
+            { "name": { "value": "quero uma tela que mostre os itens mais vendidos" } },
+            { "name": { "value": "adiciona um log quando o pagamento falhar" } },
+            { "name": { "value": "dá para mudar o preço do plano na página inicial" } },
+            { "name": { "value": "no perfil do usuário" } },
+            { "name": { "value": "na lista de pedidos" } },
+            { "name": { "value": "quando o relatório termina" } },
+            { "name": { "value": "pode ser só para os administradores" } },
+            { "name": { "value": "o total tem que bater com o extrato" } },
+            { "name": { "value": "em todas as telas" } },
+            { "name": { "value": "só na tela principal" } },
+            { "name": { "value": "tanto faz" } },
+            { "name": { "value": "deixa do jeito que você achar melhor" } },
+            { "name": { "value": "quando eu mandar o comando tem que responder em menos de um segundo" } },
+            { "name": { "value": "isso mesmo mas só para administrador" } },
+            { "name": { "value": "fecha atrasado uns cinco minutos" } },
+            { "name": { "value": "bom dia" } }
+          ]
+        }
+      ]
+    }
+  }
+}
