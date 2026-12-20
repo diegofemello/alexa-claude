@@ -296,7 +296,7 @@ async function pendurarTarefa(handlers, descricao = 'corrige o bug do relatório
   return { resposta, sessao: passo.atributos() };
 }
 
-describe('pendência só sobrevive a sim/não (revisão, achado 1)', () => {
+describe('pendência só sobrevive a sim/não', () => {
   it('enquanto há pendência, o reprompt é o da confirmação', async () => {
     const { handlers } = montar({ responder: PROPOE_TAREFA() });
     const { resposta } = await pendurarTarefa(handlers);
@@ -717,7 +717,7 @@ describe('sessão contínua: fala sem roteiro de palavras de abertura', () => {
   });
 });
 
-describe('criação incerta não vira "não consegui" (revisão, achado 3)', () => {
+describe('criação incerta não vira "não consegui"', () => {
   it('201 sem corpo legível: confirma a criação sem número', async () => {
     const { handlers } = montar({
       responder: PROPOE_TAREFA(),
@@ -755,7 +755,7 @@ describe('criação incerta não vira "não consegui" (revisão, achado 3)', () 
   });
 });
 
-describe('pedido fora de sessão (14/11: o tratador de erro quebrava e a Alexa dizia "continua dando erro")', () => {
+describe('pedido fora de sessão (o tratador de erro quebrava e a Alexa dizia "continua dando erro")', () => {
   function semSessao({ tipo = 'IntentRequest', intent } = {}) {
     const { handlerInput } = entrada({ tipo, intent });
     delete handlerInput.requestEnvelope.session;

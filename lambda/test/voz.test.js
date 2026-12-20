@@ -45,7 +45,7 @@ describe('aplicarVoz', () => {
   });
 });
 
-describe('lerConfig: VOZ (15/11: sem voz fixa; ausente ou vazia = voz padrão da Alexa)', () => {
+describe('lerConfig: VOZ (sem voz fixa; ausente ou vazia = voz padrão da Alexa)', () => {
   const falaCom = (env) => {
     const resposta = { outputSpeech: { type: 'SSML', ssml: '<speak>Oi, chefe.</speak>' } };
     aplicarVoz(resposta, lerConfig(env).voz);

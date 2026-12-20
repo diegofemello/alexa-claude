@@ -5,7 +5,7 @@ const assert = require('node:assert/strict');
 const conversa = require('../conversa');
 const { aparar, extrairTexto, textoParaFala, SISTEMA, paraApi, MAX_TURNOS, MAX_CARACTERES_HISTORICO } = conversa;
 
-describe('desfecho no histórico, sem trava de voz (14/11: qualquer voz da conta liberada)', () => {
+describe('desfecho no histórico, sem trava de voz (qualquer voz da conta liberada)', () => {
   const DONO = 'amzn1.ask.person.DONO';
   /** Histórico gravado pela versão anterior: falas com `voz` e fala sem voz (antes marcada "[outra pessoa]"). */
   const historicoAntigo = [

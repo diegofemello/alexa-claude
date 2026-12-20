@@ -5,7 +5,7 @@ const assert = require('node:assert/strict');
 const acesso = require('../acesso');
 const { autorizado } = acesso;
 
-describe('sem trava de voz (14/11, decisão do dono)', () => {
+describe('sem trava de voz', () => {
   it('não existe mais checagem de voz para criar tarefa: só a conta conta', () => {
     assert.deepEqual(Object.keys(acesso), ['autorizado']);
   });

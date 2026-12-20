@@ -109,7 +109,7 @@ describe('conduzir: conversa (antes "perguntar"; mesmas garantias)', () => {
     assert.match(FERRAMENTA_ENCERRAR.description, /chefe/);
   });
 
-  it('"não", "nada" ou "só isso" a uma oferta genérica de ajuda encerra (revisão: laço residual)', () => {
+  it('"não", "nada" ou "só isso" a uma oferta genérica de ajuda encerra', () => {
     const d = FERRAMENTA_ENCERRAR.description;
     assert.match(d, /"não", "nada" ou "só isso"/);
     assert.match(d, /oferta genérica de ajuda/);
